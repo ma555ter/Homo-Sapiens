@@ -1,5 +1,7 @@
 # Philosophy
 
+[![Euler-Kernel CI](https://github.comPhilosophy/actions/workflows/ci.yml/badge.svg)](https://github.comPhilosophy/actions/workflows/ci.yml)
+
 **Онтологический и метафизический фундамент проекта [`Вселенная Горюнова — Хокинга`](https://github.com).**
 
 Описывает природу замкнутой системы без внешнего наблюдателя, точку $\Omega = 0/0$, диалектику снятия выбора ($\nabla$), свободу и телеологию.
