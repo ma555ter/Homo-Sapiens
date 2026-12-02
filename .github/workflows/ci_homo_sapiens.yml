@@ -1,0 +1,20 @@
+name: Homo-Sapiens Bio-Invariants CI
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify-bio-models:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Chronobiology, Biomechanics & Cognitive Solvers
+        run: |
+          python3 chronobiology/circadian_m504_sim.py
+          python3 biomechanics/spine_catenary_24.py
+          python3 neuro_cognitive/mobius_attention_cell.py
