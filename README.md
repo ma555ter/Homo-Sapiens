@@ -1,5 +1,7 @@
 # Philosophy — Онтология Вселенной Горюнова — Хокинга (Euler-kernel v2.0)
 
+
+*Моему деду — механику с абсолютным слухом, педантичному романтику, архиву смысла.*
 [![Euler-Kernel CI](https://github.com)](https://github.com)
 [![Main Repo](https://shields.io)](https://github.com)
 [![DOI](https://zenodo.org)](https://doi.org)
